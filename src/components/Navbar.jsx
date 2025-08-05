@@ -49,7 +49,7 @@ const Navbar = () => {
         <div className="hidden md:flex items-center space-x-4">
           <Link
             to="/contacto"
-            className="bg-primary/20 backdrop-blur-sm border border-primary/20 hover:bg-primary/30 hover:border-primary/20 text-white px-6 py-2 rounded-lg font-medium text-sm transition-all duration-200"
+            className="bg-primary/20 backdrop-blur-sm border border-primary/30 hover:bg-primary/30 hover:border-primary/20 text-white px-6 py-2 rounded-lg font-semibold text-sm transition-all duration-200 shadow-sm"
           >
             Empezar Ahora
           </Link>
