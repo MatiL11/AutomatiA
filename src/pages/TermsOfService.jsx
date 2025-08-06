@@ -16,7 +16,7 @@ const TermsOfService = () => {
   }
 
   return (
-    <div className="min-h-screen py-30 bg-gray-50 py-16">
+    <div className="min-h-screen py-30 bg-[#FAFBFD] py-16">
       <div className="max-w-4xl mx-auto px-6 sm:px-8 lg:px-12">
         <motion.div
           initial="initial"

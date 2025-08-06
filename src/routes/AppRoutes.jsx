@@ -1,10 +1,11 @@
 import { Routes, Route } from 'react-router-dom'
 import Home from '../pages/Home'
 import TermsOfService from '../pages/TermsOfService'
-import PrivacyPolicy from '../pages/PrivacyPolicity'  
-// import Services from '../pages/Services'
-// import About from '../pages/About'
-// import Contact from '../pages/Contact'
+import PrivacyPolicy from '../pages/PrivacyPolicity'
+import Solutions from '../pages/Solutions'  
+import Plans from '../pages/Plans'
+import About from '../pages/About'
+import Resources from '../pages/Resources'
 
 const AppRoutes = () => {
   return (
@@ -12,6 +13,10 @@ const AppRoutes = () => {
       <Route path="/" element={<Home />} />
       <Route path="/terminos" element={<TermsOfService />} />
       <Route path="/privacidad" element={<PrivacyPolicy />} />
+      <Route path="/soluciones" element={<Solutions />} />
+      <Route path="/nosotros" element={<About />} />
+      <Route path="/planes" element={<Plans />} />
+      <Route path="/recursos" element={<Resources />} />
 
       {/* <Route path="/servicios" element={<Services />} />
       <Route path="/nosotros" element={<About />} />

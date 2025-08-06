@@ -2,6 +2,14 @@ import { Link } from 'react-router-dom'
 import AutomatiaLogo from '../assets/AutomatiaLogo.png'
 
 const Footer = () => {
+  // Función para hacer scroll hacia arriba al hacer click en un link
+  const scrollToTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    })
+  }
+
   return (
     <footer className="relative bg-gradient-to-br from-slate-900 via-blue-900 to-slate-800 text-white overflow-hidden">
       {/* Blue light effects - similar to Hero */}
@@ -14,7 +22,7 @@ const Footer = () => {
           {/* Company Info */}
           <div className="lg:col-span-2">
             {/* Logo con la misma técnica del Navbar */}
-            <Link to="/" className="flex items-center space-x-2 mb-4">
+            <Link to="/" onClick={scrollToTop} className="flex items-center space-x-2 mb-4">
               <div className="h-8 w-auto overflow-hidden flex items-center">
                 <img 
                   src={AutomatiaLogo} 
@@ -30,6 +38,7 @@ const Footer = () => {
             <div className="flex gap-4">
               <Link 
                 to="/contacto" 
+                onClick={scrollToTop}
                 className="bg-primary/20 backdrop-blur-sm border border-primary/30 hover:bg-primary/30 hover:border-primary/20 text-white px-6 py-2 rounded-lg font-semibold text-sm transition-all duration-200 shadow-lg"
               >
                 Comenzar ahora
@@ -42,22 +51,22 @@ const Footer = () => {
             <h4 className="text-lg font-bold mb-4">Servicios</h4>
             <ul className="space-y-2 text-gray-300">
               <li>
-                <Link to="/agentes-email" className="hover:text-white transition-colors duration-200">
+                <Link to="/agentes-email" onClick={scrollToTop} className="hover:text-white transition-colors duration-200">
                   Agentes de Email
                 </Link>
               </li>
               <li>
-                <Link to="/agentes-instagram" className="hover:text-white transition-colors duration-200">
+                <Link to="/agentes-instagram" onClick={scrollToTop} className="hover:text-white transition-colors duration-200">
                   Agentes de Instagram
                 </Link>
               </li>
               <li>
-                <Link to="/agentes-whatsapp" className="hover:text-white transition-colors duration-200">
+                <Link to="/agentes-whatsapp" onClick={scrollToTop} className="hover:text-white transition-colors duration-200">
                   Agentes de WhatsApp
                 </Link>
               </li>
               <li>
-                <Link to="/automatizacion-personalizada" className="hover:text-white transition-colors duration-200">
+                <Link to="/automatizacion-personalizada" onClick={scrollToTop} className="hover:text-white transition-colors duration-200">
                   Automatización Personalizada
                 </Link>
               </li>
@@ -69,22 +78,22 @@ const Footer = () => {
             <h4 className="text-lg font-bold mb-4">Empresa</h4>
             <ul className="space-y-2 text-gray-300">
               <li>
-                <Link to="/nosotros" className="hover:text-white transition-colors duration-200">
+                <Link to="/soluciones" onClick={scrollToTop} className="hover:text-white transition-colors duration-200">
+                  Soluciones
+                </Link>
+              </li>
+              <li>
+                <Link to="/nosotros" onClick={scrollToTop} className="hover:text-white transition-colors duration-200">
                   Sobre Nosotros
                 </Link>
               </li>
               <li>
-                <Link to="/casos-exito" className="hover:text-white transition-colors duration-200">
-                  Casos de Éxito
+                <Link to="/planes" onClick={scrollToTop} className="hover:text-white transition-colors duration-200">
+                  Planes
                 </Link>
               </li>
               <li>
-                <Link to="/blog" className="hover:text-white transition-colors duration-200">
-                  Blog
-                </Link>
-              </li>
-              <li>
-                <Link to="/contacto" className="hover:text-white transition-colors duration-200">
+                <Link to="/contacto" onClick={scrollToTop} className="hover:text-white transition-colors duration-200">
                   Contacto
                 </Link>
               </li>
@@ -144,10 +153,10 @@ const Footer = () => {
         <div className="border-t border-gray-700/50 pt-6 text-center text-gray-400 text-sm">
           <p>&copy; 2024 AutomatiA. Todos los derechos reservados.</p>
           <div className="flex justify-center gap-6 mt-2">
-            <Link to="/privacidad" className="hover:text-white transition-colors duration-200">
+            <Link to="/privacidad" onClick={scrollToTop} className="hover:text-white transition-colors duration-200">
               Política de Privacidad
             </Link>
-            <Link to="/terminos" className="hover:text-white transition-colors duration-200">
+            <Link to="/terminos" onClick={scrollToTop} className="hover:text-white transition-colors duration-200">
               Términos de Servicio
             </Link>
           </div>

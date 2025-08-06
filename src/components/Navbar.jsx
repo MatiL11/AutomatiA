@@ -5,17 +5,23 @@ import AutomatiaLogo from '../assets/AutomatiaLogo.png'
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const location = useLocation()
+  
+  // Determinar si estamos en la página de inicio
+  const isHomePage = location.pathname === '/'
 
   const navItems = [
-    { name: 'Soluciones', path: '/producto' },
-    { name: 'Casos de Éxito', path: '/casos-uso' },
+    { name: 'Soluciones', path: '/soluciones' },
     { name: 'Sobre Nosotros', path: '/nosotros' },
-    { name: 'Planes', path: '/precios' },
+    { name: 'Planes', path: '/planes' },
     { name: 'Recursos', path: '/recursos' }
   ]
 
   return (
-    <nav className="absolute top-0 left-0 right-0 z-50 text-white px-6 py-6">
+    <nav className={`${
+      isHomePage 
+        ? 'absolute top-0 left-0 right-0 z-50' 
+        : 'fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-slate-900 via-blue-900 to-slate-800 backdrop-blur-md shadow-lg'
+    } text-white px-6 py-6 transition-all duration-300`}>
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center space-x-2">
