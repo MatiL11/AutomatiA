@@ -45,7 +45,7 @@ const AIAgents = () => {
   ]
 
   return (
-    <section className="pt-20 bg-[#FAFBFD] overflow-x-hidden">
+    <section className="py-20 bg-[#FAFBFD] overflow-x-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header Section */}
         <motion.div 
@@ -74,8 +74,8 @@ const AIAgents = () => {
             <motion.div 
               key={agent.id}
               className="bg-white border border-gray-200 rounded-2xl p-6 lg:p-8 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group h-full flex flex-col"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, x: -50 }}
+              whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
               viewport={{ once: true }}
             >
