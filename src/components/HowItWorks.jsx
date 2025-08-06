@@ -22,7 +22,7 @@ const HowItWorks = () => {
       image: searchImage,
       icon: <img width="64" height="64" src="https://img.icons8.com/ios-glyphs/64/fine-print--v1.png" alt="analyze" className='w-10 h-10 invert'/>,
 
-      color: "from-blue-500 to-blue-600"
+      color: "from-primary to-primary-600"
     },
     {
       id: 2,
@@ -38,7 +38,7 @@ const HowItWorks = () => {
       image: createImage,
       icon: <img width="64" height="64" src="https://img.icons8.com/ios-filled/64/design--v1.png" alt="design" className='w-9 h-9 invert'/>,
 
-      color: "from-blue-500 to-blue-600"
+      color: "from-primary to-primary-600"
     },
     {
       id: 3,
@@ -54,7 +54,7 @@ const HowItWorks = () => {
       image: rocketImage,
       icon: <img width="64" height="64" src="https://img.icons8.com/ios-glyphs/64/rocket.png" alt="rocket" className='w-10 h-10 invert'/>,
 
-      color: "from-blue-500 to-blue-600"
+      color: "from-primary to-primary-600"
     }
   ]
 
@@ -98,7 +98,7 @@ const HowItWorks = () => {
   }
 
   return (
-    <section className="py-20 bg-[#FAFBFD] overflow-x-hidden">
+    <section className="pt-20 bg-[#FAFBFD] overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <motion.div 
@@ -116,9 +116,9 @@ const HowItWorks = () => {
           </p>
         </motion.div>
 
-        {/* Steps Navigation - Nuevo diseño como títulos */}
+        {/* Steps Navigation */}
         <motion.div 
-          className="flex flex-col lg:flex-row justify-center items-center gap-8 lg:gap-16"
+          className="flex flex-col mb-4 lg:flex-row justify-center items-center gap-8 lg:gap-16"
           variants={containerVariants}
           initial="hidden"
           whileInView="visible"
@@ -171,12 +171,13 @@ const HowItWorks = () => {
               initial="hidden"
               animate="visible"
               exit="exit"
-              className="space-y-6"
+              className="space-y-6 pl-22"
+
             >
               <div className="flex items-center gap-4 mb-6">
-                <div className={`w-16 h-16 rounded-2xl bg-gradient-to-r ${steps[activeStep].color} flex items-center justify-center text-white text-2xl shadow-lg`}>
+                {/* <div className={`w-16 h-16 rounded-2xl bg-gradient-to-r ${steps[activeStep].color} flex items-center justify-center text-white text-2xl shadow-lg`}>
                   {steps[activeStep].icon}
-                </div>
+                </div> */}
                 <div>
                   <div className="text-sm font-medium text-gray-500 uppercase tracking-wide">
                     Paso {steps[activeStep].id}
@@ -239,21 +240,21 @@ const HowItWorks = () => {
 
         {/* CTA Button */}
         <motion.div 
-          className="text-center mt-20"
+          className="text-center mt-12"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3 }}
           viewport={{ once: true }}
         >
           <motion.button 
-            className="relative bg-gradient-to-r from-[#3957ED] to-[#8B5CF6] text-white font-black px-12 py-4 rounded-2xl text-lg shadow-2xl overflow-hidden group"
+            className="!bg-primary backdrop-blur-sm border border-primary/30 hover:!bg-primary/90 hover:border-primary/20 text-white px-8 py-3 rounded-lg font-semibold text-lg transition-all duration-200 shadow-lg"
             whileHover={{ scale: 1.05, y: -2 }}
             whileTap={{ scale: 0.98 }}
           >
-            <span className="relative z-10 flex items-center gap-3">
+            <span className="flex items-center gap-3">
               Comenzar Ahora
               <motion.svg 
-                className="w-6 h-6"
+                className="w-5 h-5"
                 fill="none" 
                 stroke="currentColor" 
                 viewBox="0 0 24 24"
@@ -262,12 +263,8 @@ const HowItWorks = () => {
               >
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </motion.svg>
+
             </span>
-            
-            {/* Hover effect */}
-            <motion.div 
-              className="absolute inset-0 bg-gradient-to-r from-[#4F46E5] to-[#9333EA] opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-            />
           </motion.button>
           
           <motion.p 
