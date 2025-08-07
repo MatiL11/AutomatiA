@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import { 
   CheckIcon,
   XMarkIcon,
@@ -250,9 +251,9 @@ const Plans = () => {
             <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
               Nuestros expertos te ayudarán a encontrar la solución perfecta para tu negocio
             </p>
-            <button className="bg-white text-[#1B3788] px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-all duration-300 shadow-lg hover:shadow-xl">
+            <Link to="/contacto" className="bg-white text-[#1B3788] px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-all duration-300 shadow-lg hover:shadow-xl">
               Solicitar Consulta Gratuita
-            </button>
+            </Link>
           </div>
         </motion.div>
       </div>

@@ -25,7 +25,7 @@ const Hero = () => {
           {/* Action buttons */}
           <div className="flex gap-6 justify-center">
             <Link
-              to="/contacto"
+              to="/soluciones"
               className="bg-primary/20 backdrop-blur-sm border border-primary/30 hover:bg-primary/30 hover:border-primary/20 text-white px-6 py-2 rounded-lg font-semibold text-sm transition-all duration-200 shadow-lg"
             >
               Explorá Soluciones

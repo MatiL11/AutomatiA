@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import { 
   HeartIcon, 
   EyeIcon, 
@@ -329,9 +330,9 @@ const About = () => {
               <p className="text-xl mb-8 text-white/90">
                 Hablemos sobre cómo podemos ayudarte a automatizar tus procesos
               </p>
-              <button className="bg-white text-[#1B3788] px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-all duration-300 shadow-lg hover:shadow-xl">
+              <Link to="/contacto" className="bg-white text-[#1B3788] px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-all duration-300 shadow-lg hover:shadow-xl">
                 Hablemos sobre tu negocio
-              </button>
+              </Link>
             </div>
           </motion.div>
         </motion.div>

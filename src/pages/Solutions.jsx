@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { Link } from 'react-router-dom'
 import { 
   EnvelopeIcon, 
   ChatBubbleLeftRightIcon, 
@@ -258,9 +259,12 @@ const Solutions = () => {
                 Creamos soluciones personalizadas para tus necesidades específicas
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <button className="bg-white text-[#1B3788] px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-all duration-300 shadow-lg hover:shadow-xl">
+                <Link 
+                  to="/contacto" 
+                  className="bg-white text-[#1B3788] px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-all duration-300 shadow-lg hover:shadow-xl inline-block text-center"
+                >
                   Consulta Personalizada
-                </button>
+                </Link>
               </div>
             </div>
           </motion.div>
