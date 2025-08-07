@@ -6,6 +6,7 @@ import Solutions from '../pages/Solutions'
 import Plans from '../pages/Plans'
 import About from '../pages/About'
 import Resources from '../pages/Resources'
+import Contact from '../pages/Contact'
 
 const AppRoutes = () => {
   return (
@@ -17,7 +18,7 @@ const AppRoutes = () => {
       <Route path="/nosotros" element={<About />} />
       <Route path="/planes" element={<Plans />} />
       <Route path="/recursos" element={<Resources />} />
-
+      <Route path="/contacto" element={<Contact />} />
       {/* <Route path="/servicios" element={<Services />} />
       <Route path="/nosotros" element={<About />} />
       <Route path="/contacto" element={<Contact />} /> */}

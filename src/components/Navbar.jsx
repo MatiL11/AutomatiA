@@ -10,10 +10,11 @@ const Navbar = () => {
   const isHomePage = location.pathname === '/'
 
   const navItems = [
+    { name: 'Inicio', path: '/' },
     { name: 'Soluciones', path: '/soluciones' },
     { name: 'Sobre Nosotros', path: '/nosotros' },
     { name: 'Planes', path: '/planes' },
-    { name: 'Recursos', path: '/recursos' }
+    // { name: 'Recursos', path: '/recursos' }
   ]
 
   return (

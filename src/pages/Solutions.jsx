@@ -41,7 +41,7 @@ const Solutions = () => {
         "Seguimiento de ventas",
         "Soporte técnico"
       ],
-      gradient: "from-blue-500 to-cyan-500"
+      gradient: "from-slate-400 to-slate-600"
     },
     {
       id: 2,
@@ -60,7 +60,7 @@ const Solutions = () => {
         "Soporte al cliente",
         "Notificaciones automáticas"
       ],
-      gradient: "from-green-500 to-emerald-500"
+      gradient: "from-emerald-400 to-emerald-600"
     },
     {
       id: 3,
@@ -79,7 +79,7 @@ const Solutions = () => {
         "Engagement con audiencia",
         "Crecimiento orgánico"
       ],
-      gradient: "from-pink-500 to-rose-500"
+      gradient: "from-rose-400 to-rose-600"
     },
     {
       id: 4,
@@ -98,7 +98,7 @@ const Solutions = () => {
         "Encuestas telefónicas",
         "Recordatorios de citas"
       ],
-      gradient: "from-purple-500 to-indigo-500"
+      gradient: "from-indigo-400 to-indigo-600"
     },
     {
       id: 5,
@@ -117,7 +117,7 @@ const Solutions = () => {
         "Gestión documental",
         "Compliance automático"
       ],
-      gradient: "from-orange-500 to-red-500"
+      gradient: "from-orange-400 to-red-600"
     },
     {
       id: 6,
@@ -136,7 +136,7 @@ const Solutions = () => {
         "Workflows específicos",
         "Soluciones enterprise"
       ],
-      gradient: "from-gray-600 to-gray-800"
+      gradient: "from-gray-400 to-gray-600"
     }
   ]
 
@@ -153,7 +153,7 @@ const Solutions = () => {
           <motion.div variants={fadeInUp} className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
               Soluciones de Automatización
-              <span className="block text-transparent bg-clip-text bg-[#1B3788]">
+              <span className="block pb-2 text-transparent bg-clip-text bg-gradient-to-r from-[#1B3788] to-blue-600">
                 con IA
               </span>
             </h1>
@@ -172,22 +172,35 @@ const Solutions = () => {
                   initial={{ opacity: 0, y: 50 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
-                  className="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden group flex flex-col h-full"
+                  className="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 overflow-hidden group flex flex-col h-full relative"
                 >
-                  {/* Header with gradient */}
-                  <div className={`bg-gradient-to-r ${agent.gradient} p-6 text-white`}>
-                    <div className="flex items-center space-x-4">
-                      <div className="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center">
-                        <IconComponent className="w-6 h-6" />
-                      </div>
-                      <h3 className="text-2xl font-bold">{agent.title}</h3>
+                  {/* Header with gradient and light effects */}
+                  <div className={`bg-gradient-to-r ${agent.gradient} p-6 text-white relative overflow-hidden`}>
+                    {/* Light effects */}
+                    <div className="absolute inset-0">
+                      <div className="absolute top-0 left-1/4 w-32 h-32 bg-white/10 rounded-full blur-xl opacity-60"></div>
+                      <div className="absolute bottom-0 right-1/4 w-24 h-24 bg-white/15 rounded-full blur-lg opacity-40"></div>
+                      <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-40 h-40 bg-white/5 rounded-full blur-2xl"></div>
                     </div>
-                    <p className="mt-4 text-white/90">{agent.description}</p>
+                    
+                    <div className="flex items-center space-x-4 relative z-10">
+                      <div className="w-12 h-12 bg-white/20 rounded-lg flex items-center justify-center relative">
+                        {/* Icon light effects */}
+                        <div className="absolute inset-0 bg-white/10 rounded-lg blur-sm"></div>
+                        <div className="absolute inset-0 bg-white/5 rounded-lg blur-md"></div>
+                        <IconComponent className="w-6 h-6 relative z-10" />
+                      </div>
+                      <h3 className="text-2xl font-bold relative z-10">{agent.title}</h3>
+                    </div>
+                    <p className="mt-4 text-white/90 relative z-10">{agent.description}</p>
                   </div>
 
                   {/* Content */}
-                  <div className="p-6 flex-1 flex flex-col">
-                    <div className="grid md:grid-cols-2 gap-6 flex-1">
+                  <div className="p-6 flex-1 flex flex-col relative">
+                    {/* Subtle background light effect */}
+                    <div className="absolute top-0 right-0 w-32 h-32 bg-blue-50/30 rounded-full blur-3xl opacity-20"></div>
+                    
+                    <div className="grid md:grid-cols-2 gap-6 flex-1 relative z-10">
                       {/* Benefits */}
                       <div>
                         <h4 className="text-lg font-semibold text-gray-900 mb-3">Beneficios</h4>
@@ -207,7 +220,7 @@ const Solutions = () => {
                         <ul className="space-y-2">
                           {agent.useCases.map((useCase, idx) => (
                             <li key={idx} className="flex items-start space-x-2">
-                              <div className="w-1.5 h-1.5 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                              <div className="w-1.5 h-1.5 bg-primary-500 rounded-full mt-2 flex-shrink-0"></div>
                               <span className="text-gray-600 text-sm">{useCase}</span>
                             </li>
                           ))}
@@ -216,7 +229,7 @@ const Solutions = () => {
                     </div>
 
                     {/* CTA Buttons */}
-                    <div className="flex flex-col sm:flex-row gap-3 mt-6 pt-6 border-t border-gray-100">
+                    <div className="flex flex-col sm:flex-row gap-3 mt-6 pt-6 border-t border-gray-100 relative z-10">
                       <button className="flex-1 bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-200 text-center">
                         Ver en Acción
                       </button>
@@ -231,20 +244,24 @@ const Solutions = () => {
           </motion.div>
 
           {/* Bottom CTA */}
-          <motion.div variants={fadeInUp} className="text-center bg-gradient-to-r from-primary to-primary-600 rounded-2xl p-8 md:p-12 text-white">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              ¿No encuentras lo que buscas?
-            </h2>
-            <p className="text-xl mb-8 text-white/90">
-              Creamos soluciones personalizadas para tus necesidades específicas
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="bg-white text-primary hover:bg-gray-100 px-8 py-3 rounded-lg font-semibold transition-all duration-200">
-                Consulta Personalizada
-              </button>
-              <button className="border border-white text-white hover:bg-white hover:text-primary px-8 py-3 rounded-lg font-semibold transition-all duration-200">
-                Ver Todos los Casos
-              </button>
+          <motion.div variants={fadeInUp} className="relative text-center bg-gradient-to-br from-slate-900 via-blue-900 to-slate-800 rounded-2xl p-8 md:p-12 text-white overflow-hidden">
+            {/* Blue light effects */}
+            <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/4 w-[600px] h-[400px] bg-blue-500 opacity-20 rounded-full blur-3xl"></div>
+            <div className="absolute top-10 left-1/3 w-[300px] h-[300px] bg-blue-400 opacity-15 rounded-full blur-2xl"></div>
+            <div className="absolute top-5 right-1/3 w-[200px] h-[200px] bg-primary opacity-25 rounded-full blur-xl"></div>
+            
+            <div className="relative z-10">
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                ¿No encuentras lo que buscas?
+              </h2>
+              <p className="text-xl mb-8 text-white/90">
+                Creamos soluciones personalizadas para tus necesidades específicas
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                <button className="bg-white text-[#1B3788] px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-all duration-300 shadow-lg hover:shadow-xl">
+                  Consulta Personalizada
+                </button>
+              </div>
             </div>
           </motion.div>
         </motion.div>

@@ -71,7 +71,7 @@ const About = () => {
           <motion.div variants={fadeInUp} className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
               Quiénes
-              <span className="block text-transparent bg-clip-text bg-[#1B3788]">
+              <span className="block pb-2 text-transparent bg-clip-text bg-gradient-to-r from-[#1B3788] to-blue-600">
                 somos
               </span>
             </h1>
@@ -329,7 +329,7 @@ const About = () => {
               <p className="text-xl mb-8 text-white/90">
                 Hablemos sobre cómo podemos ayudarte a automatizar tus procesos
               </p>
-              <button className="bg-white/20 backdrop-blur-sm border border-white/30 hover:bg-white/30 hover:border-white/20 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-200 shadow-lg hover:shadow-xl">
+              <button className="bg-white text-[#1B3788] px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-all duration-300 shadow-lg hover:shadow-xl">
                 Hablemos sobre tu negocio
               </button>
             </div>
